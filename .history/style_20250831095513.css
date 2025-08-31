@@ -1,0 +1,15 @@
+body{
+   padding:0px;
+}
+.bg{
+   width: 100%;
+   height:95vh;
+   background-image: url('img/');
+   background-size: cover;
+   background-position:bottom left;
+   animation:name 20s linear infinite ;
+}
+@keyframes name {
+   from{background-position:bottom left;}
+   to{background-position:bottom right;}
+}

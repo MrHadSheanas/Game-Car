@@ -1,0 +1,75 @@
+body{
+   padding:0px;
+}
+.bg{
+   width: 100%;
+   height:95vh;
+   background-image: url('img/Screenshot_31-8-2025_94841_www.bing.com.jpeg');
+   background-position:bottom left;
+   animation:name 10s linear infinite ;
+}
+.one{
+   width: 80px;
+   height:8.5vh;
+    position: absolute;
+   top: 81vh;
+   left: -100px;
+}
+.one1{
+   position: absolute;
+   top: 81vh;
+   left: -100px;
+   animation: move1 2s linear infinite;
+}
+.one2{
+ animation: move1 12s linear infinite;  
+}
+.one3{
+    animation: move1 6s linear infinite;  
+
+}
+.one4{
+    animation: move1 3s linear infinite;  
+
+}
+.sun{
+   position: absolute;
+   top: 5vh;
+   left: 1000px;
+   animation: sun 10s linear infinite;
+   width: 50px;
+   height: ;
+   }
+   @keyframes sun{
+      0%{
+
+      }
+}
+
+#game{
+   width: 60px;
+   height:8vh;
+   position: absolute;
+   top: 79vh;
+   left: 1200px;
+}
+
+
+@keyframes move1{
+   10%{
+      position: absolute;
+      left: 20%;
+      top: 80vh;
+   }
+   100%{
+       display: block;
+      position:absolute;
+      left:1200px;
+      top: 80vh;
+   }
+}
+
+@keyframes name {
+   from{background-position:bottom right;}
+   to{background-position:bottom left;}
+}

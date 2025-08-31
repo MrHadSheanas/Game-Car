@@ -1,0 +1,1 @@
+let fast =document.getElementById('fa')

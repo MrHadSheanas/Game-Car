@@ -1,0 +1,39 @@
+body{
+   padding:0px;
+}
+.bg{
+   width: 100%;
+   height:95vh;
+   background-image: url('img/Screenshot_31-8-2025_94841_www.bing.com.jpeg');
+   background-position:bottom left;
+   animation:name 10s linear infinite ;
+}
+.one{
+   width: 80px;
+   height:8.5vh;
+}
+.one1{
+   position: absolute;
+   top: 81vh;
+   animation: move1 10s linear;
+   display: none;
+}
+@keyframes move1{
+   10%{
+      display: block;
+      position: relative;
+      left: 20%;
+   }
+   99%{
+      
+      position: relative;
+      left:1500px;
+   }
+   100%{
+      display: none;
+   }
+}
+@keyframes name {
+   from{background-position:bottom right;}
+   to{background-position:bottom left;}
+}
