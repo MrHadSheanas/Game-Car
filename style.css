@@ -7,6 +7,7 @@ body{
    background-image: url('img/Screenshot_31-8-2025_94841_www.bing.com.jpeg');
    background-position:bottom left;
    animation:name 10s linear infinite ;
+   display: none;
 }
 .one{
    width: 80px;
@@ -15,6 +16,10 @@ body{
    top: 81vh;
    left: -100px;
    display: none;
+   
+}
+.one12{
+   display: block;
 }
 .two{
    width: 90px;
@@ -60,14 +65,14 @@ body{
    display: none;
 }
 .one2{
- animation: move1 12s linear;  
+ animation: move1 12s linear infinite;  
 }
 .one3{
-    animation: move1 6s linear;  
+    animation: move1 6s linear infinite;  
 
 }
 .one4{
-    animation: move1 3s linear;  
+    animation: move1 3s linear infinite;  
 
 }
 .sun{
@@ -121,4 +126,10 @@ body{
 @keyframes name {
    from{background-position:bottom right;}
    to{background-position:bottom left;}
+}
+
+
+#bigcar{
+   display: block;
+
 }
